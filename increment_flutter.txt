@@ -1,0 +1,25 @@
+class NinthOne extends StatefulWidget {
+ const NinthOne ({super.key});
+  @override
+  State<NinthOne> createState() => NinthOneState();
+  }
+
+
+class NinthOneState extends State<NinthOne>{
+ int counter = 0;
+ void _incrementcounter() {
+   setState(() {
+     counter++;
+   });
+ }
+
+
+
+@override
+  Widget build(BuildContext context){
+
+    return Directionality(textDirection: TextDirection.ltr,
+        child: Column(children: [Text('count $counter',style: TextStyle(fontSize: 20),),
+        ElevatedButton(onPressed: _incrementcounter, child: Text('increment'))],));
+}
+}
